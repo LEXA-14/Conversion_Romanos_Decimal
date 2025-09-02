@@ -1,0 +1,14 @@
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\bin\Debug\net8.0\Conversion_Romanos_Decimal.exe
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\bin\Debug\net8.0\Conversion_Romanos_Decimal.deps.json
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\bin\Debug\net8.0\Conversion_Romanos_Decimal.runtimeconfig.json
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\bin\Debug\net8.0\Conversion_Romanos_Decimal.dll
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\bin\Debug\net8.0\Conversion_Romanos_Decimal.pdb
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\Conversion_Romanos_Decimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\Conversion_Romanos_Decimal.AssemblyInfoInputs.cache
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\Conversion_Romanos_Decimal.AssemblyInfo.cs
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\Conversion_Romanos_Decimal.csproj.CoreCompileInputs.cache
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\Conversion_Romanos_Decimal.dll
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\refint\Conversion_Romanos_Decimal.dll
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\Conversion_Romanos_Decimal.pdb
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\Conversion_Romanos_Decimal.genruntimeconfig.cache
+C:\Programacion Aplicada1\Conversion_Romanos_Decimal\obj\Debug\net8.0\ref\Conversion_Romanos_Decimal.dll

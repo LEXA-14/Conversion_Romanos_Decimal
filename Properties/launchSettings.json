@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Conversion_Romanos_Decimal": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
